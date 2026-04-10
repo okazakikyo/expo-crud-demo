@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "skills": {
+    "building-native-ui": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "342df93f481a0dba919f372d6c7b40d2b4bf5b51dd24363aea2e5d0bae27a6fa"
+    },
+    "code-review:review-local-changes": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "966a78d984f4e0c88ae8cc43b9251711dcb53cc2501588ccc7c8de1adcdf9e0c"
+    },
+    "code-review:review-pr": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "98d6b8ec6f8abb67009eb6b5d9de0b5a1fe1e427cee6d8da1dc44e3f57e7a68a"
+    },
+    "customaize-agent:agent-evaluation": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "d917faa450fb4e42ed8d5f99e06055359ef183cbb22bb4508ee9d87c4f9301a8"
+    },
+    "customaize-agent:apply-anthropic-skill-best-practices": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "38318b3aeff54d23fce20bcb21d07e1e34c45ed2c13ac82a30636decc2612166"
+    },
+    "customaize-agent:context-engineering": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "4de2c223730ca341661d26d5f74912bdae6ed9be1c04c1965a4be260bf1ff640"
+    },
+    "customaize-agent:create-command": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "f84ce04dc36636eb919604a7335798774215994d8e5a0c0512ec097ccf810c95"
+    },
+    "customaize-agent:create-hook": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "c43febc9d9d155308f68412c658cb96918b213f39c3621a2dc4050f009c2cdcb"
+    },
+    "customaize-agent:create-rule": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "5b1919c7f7b86b5512a8cfa2024b3ddb26d812c931552257dbfc333fd81ea372"
+    },
+    "customaize-agent:create-skill": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "4b2a9813282b42e247620b551f1384dee9ff8759f7b058e888e8689ebd347015"
+    },
+    "customaize-agent:prompt-engineering": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "c7947d29aecd064e764e6fe1671ad52014f4fd866f21e2d593316e8ecc941b12"
+    },
+    "customaize-agent:test-prompt": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "5a0c938ae63f88cd215a0e48f86bfaacb1816537099d9bfbb4d2dd29c96145c6"
+    },
+    "customaize-agent:thought-based-reasoning": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "c3b15859f7f9141a5e299c00a8cbbd84006f4e55e32ca29d9551e7fcb323fa22"
+    },
+    "ddd:setup-code-formating": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "df1fb81d0f79b249779e3bda6fdf47d44bb91ce14f22072a0da7a59c1fde5cb6"
+    },
+    "docs:update-docs": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "e9c6dfe09d6429464f335bf7d62814726ceb234b2e51ff1a68d0b1b20ffd2aaa"
+    },
+    "docs:write-concisely": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "658c23f8db12c7fc71e87c1ce81c74295b7ab6dca5a3a92232ff43339c09abf3"
+    },
+    "expo-api-routes": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "015c6b849507fda73fcc32d2448f033aaaaa21f5229085342b8421727a90cafb"
+    },
+    "expo-cicd-workflows": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "700b20b575fcbe75ad238b41a0bd57938abe495e62dc53e05400712ab01ee7c0"
+    },
+    "expo-deployment": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "9ea9f16374765c1b16764a51bd43a64098921b33f48e94d9c5c1cce24b335c10"
+    },
+    "expo-dev-client": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "234e2633b7fbcef2d479f8fe8ab20d53d08ed3e4beec7c965da4aff5b43affe7"
+    },
+    "expo-module": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "c1e47893d207b68c9a2a5b0de3f97042f82a65c0b3c3a33a7114029211b8e89b"
+    },
+    "expo-tailwind-setup": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "d39e806942fe880347f161056729b588a3cb0f1796270eebf52633fe11cfdce1"
+    },
+    "fpf:actualize": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "e6504a7b0d30ba16d8c948bb461d57d5c08b86b043e0654be0ce10057b00caf2"
+    },
+    "fpf:decay": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "3161141d6ee76dd7d0a03a488534db559294397ce0c7cffb5c5a91be51cc838d"
+    },
+    "fpf:propose-hypotheses": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "0984c0c3fcfc930d20b6c9536567592b244f95542b8d4521d82b42cc1ed681f1"
+    },
+    "kaizen:analyse-problem": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "e47f72caeb8b5c3e1bc070bbb7d701be2b801ba6637e34a02a339033b7533e32"
+    },
+    "kaizen:cause-and-effect": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "719463874fd29e49a04158f73692b51cd6e3d8e9da661ef308dbbfa2f9bfc278"
+    },
+    "kaizen:kaizen": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "3f094fd2781103ac262cb07a7f54b168e60760bd9d98a1e6aad213e82ffffffd"
+    },
+    "kaizen:plan-do-check-act": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "78aab9ec383133da9b52a1cc17c06889b361aeda301f28611b169d12186b6ecc"
+    },
+    "kaizen:root-cause-tracing": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "a7ffb110a65c8a2f5cae31ec4a8f5e0e2e44f8f032a24a6d59ceb7446ff1d2ac"
+    },
+    "kaizen:why": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "1a4b45a0016a1aaf4842f6e996fe08ce2b4b62b454db0d0414035782d8185c0a"
+    },
+    "native-data-fetching": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "3cd0ba91f359f9f84cd40f36f356287994a0e952520fac6e03ef7952d0397879"
+    },
+    "reflexion:memorize": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "046e7d9e55b80895e3241e8954f8ac412a053cca0c3d51f060971a9b46559c75"
+    },
+    "reflexion:reflect": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "350d39a25167a81378afe16708a2e454adf8649c40c2bdd6422e8c0b37308232"
+    },
+    "sadd:judge": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "e9a9a42327e4998bcc2376daaffa21c5e3356cb7fa4bcc12c6e0b4d920595bfc"
+    },
+    "sadd:tree-of-thoughts": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "5d319eb1842aec18fbceffbadfa15ac1f8f4cbc2762901b4e34002e79f70cd78"
+    },
+    "sdd:add-task": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "4b7f2ec756ff2b1111da06acde9d1d2263a70a379eb90f4031b8f70400ff982d"
+    },
+    "sdd:create-ideas": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "2eea4e11669be9c5d610015dfc0cc3c163a5b1ff4885797f38ff074aaa646a3d"
+    },
+    "sdd:implement": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "144cabc3ed4348fd9a10b013830855cfaae574755a9ef554c56727d1d0ecaabc"
+    },
+    "sdd:plan": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "e235141bc90a840092049c2c3f4e8764ef5b8e0360b09e2f8223def777141aab"
+    },
+    "supabase": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "computedHash": "cb675a889c60172febe84740e7c22b600c8241c390deaff3d368c408f10dffdf"
+    },
+    "tdd:fix-tests": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "7f0f0c253dcddd7fbb48e2ee7ac89488c06183cda0803f7dae12bbdfbb0881cf"
+    },
+    "tdd:test-driven-development": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "ad7a583061aebd9636aca2572c0a6582ececaa2c297492d31e7059331f71a06d"
+    },
+    "tdd:write-tests": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "52ad3f127e7043d768f0ad8cf86941fc11c44498892eb15c8d8ae1b5ec24b6ac"
+    },
+    "tech-stack:add-typescript-best-practices": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "computedHash": "62c8b0d0a675ee68dc85611e8b56607f90437d81c6574e9cf38991b55dcf81cf"
+    },
+    "upgrading-expo": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "939a6820e0d6ead943bb4ad93cec647815e73fbc04043401773b2138e9e13b69"
+    },
+    "use-dom": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "computedHash": "8eca0e229f16e3499e5dbf791a79f5a5cba1e98b4af88ca495c903930d7f1ba0"
+    }
+  }
+}
